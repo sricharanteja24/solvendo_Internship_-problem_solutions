@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-05",
+  "claim": "The Rome Statute of the International Criminal Court currently has 137 states parties.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "International Criminal Law / Rome Statute",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XVIII.10",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/doc/publication/mtdsg/volume%20ii/chapter%20xviii/xviii-10.en.pdf",
+      "title": "Rome Statute of the International Criminal Court — UNTC Status (Chapter XVIII.10)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "pdf",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Page 1 — STATUS",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "STATUS: Signatories: 137. Parties: 125."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XVIII.10 records 137 signatories and 125 states parties to the Rome Statute, contradicting the claim of 137 states parties.",
+  "discrepancy_type": "signatories_confused_with_parties",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

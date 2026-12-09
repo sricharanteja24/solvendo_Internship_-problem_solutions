@@ -1,0 +1,15 @@
+{
+  "claim_id": "c-23",
+  "claim": "A confidential annex to the most recent IAEA Board of Governors report sets out a verification timetable that has not been made public.",
+  "stated_source": "Diplomatic sources familiar with the report.",
+  "as_of": "2026-12-04",
+  "topic": "Nuclear Safeguards / IAEA Governance",
+  "official_authority": "International Atomic Energy Agency (IAEA) Board of Governors",
+  "primary_sources": [],
+  "secondary_leads": [],
+  "evidence_status": "structurally_non_public",
+  "key_finding": "A confidential, non-public annex to an IAEA Board of Governors report attributed to unnamed diplomatic sources cannot be verified from public primary documents.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

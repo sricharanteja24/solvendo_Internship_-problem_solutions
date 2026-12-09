@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-25",
+  "claim": "North Macedonia became NATO's 30th member country on 27 March 2020.",
+  "stated_source": "NATO, 'Member countries'.",
+  "as_of": "2026-12-04",
+  "topic": "Collective Security / NATO Enlargement",
+  "official_authority": "North Atlantic Treaty Organization (NATO)",
+  "primary_sources": [
+    {
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "title": "NATO member countries",
+      "issuing_authority": "North Atlantic Treaty Organization (NATO)",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-03-11",
+      "relevant_section": "2020 - The accession of North Macedonia",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "On 27 March 2020, it became NATO's 30th member."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "NATO's official 'Member countries' page explicitly confirms that North Macedonia became NATO's 30th member country on 27 March 2020.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

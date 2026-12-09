@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-13",
+  "claim": "The United States signed the Rome Statute on 31 December 2000 and has never ratified it.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "International Criminal Law / Rome Statute",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XVIII.10",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+      "title": "Rome Statute of the International Criminal Court — UNTC Status (Chapter XVIII.10)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Participants table & End Note 12 (United States of America)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Note 12: In a communication received on 6 May 2002, the Government of the United States of America informed the Secretary-General that the United States does not intend to become a party to the treaty and has no legal obligations arising from its signature on December 31, 2000. No ratification is recorded."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XVIII.10 confirms the United States signed the Rome Statute on 31 December 2000 and has never ratified it (notifying on 6 May 2002 of its intention not to become a party).",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.01
+}

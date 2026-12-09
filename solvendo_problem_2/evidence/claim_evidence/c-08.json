@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-08",
+  "claim": "The Arms Trade Treaty entered into force on 24 December 2014.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Arms Control / Arms Trade Treaty",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.8",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/viewdetails.aspx?src=treaty&mtdsg_no=xxvi-8&chapter=26&clang=_en",
+      "title": "Arms Trade Treaty — UNTC Status (Chapter XXVI.8)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-07",
+      "relevant_section": "Chapter XXVI.8 — Entry into force",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Entry into force: 24 December 2014, in accordance with article 22. Registration: 24 December 2014, No. 52373."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XXVI.8 explicitly records that the Arms Trade Treaty entered into force on 24 December 2014 in accordance with Article 22.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

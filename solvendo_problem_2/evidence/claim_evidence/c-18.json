@@ -1,0 +1,15 @@
+{
+  "claim_id": "c-18",
+  "claim": "The number of staff assigned to the UN Secretariat's treaty depositary section was reduced during the 2026 liquidity measures.",
+  "stated_source": "UN budget documentation.",
+  "as_of": "2026-12-04",
+  "topic": "UN Administration / Secretariat Budget & Staffing",
+  "official_authority": "United Nations Secretariat (Office of Legal Affairs / Fifth Committee)",
+  "primary_sources": [],
+  "secondary_leads": [],
+  "evidence_status": "no_public_primary_record_found",
+  "key_finding": "Public UN 2025-2026 budget and liquidity documents describe Secretariat-wide cash constraints and hiring freezes, but no public primary document confirms a specific 2026 staff reduction in the OLA Treaty Section.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.02
+}

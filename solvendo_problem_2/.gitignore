@@ -1,0 +1,23 @@
+# Environment & API keys (keep .env.example tracked)
+.env
+.env.local
+
+# Python virtual environments & bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Optional runtime HTTP disk cache (keep evidence/claim_evidence/ tracked)
+evidence/http_cache/
+
+# Logs & OS/editor clutter
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

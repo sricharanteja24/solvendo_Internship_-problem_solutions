@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-24",
+  "claim": "The Russian Federation signed the Rome Statute on 13 September 2000 and has never ratified it.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "International Criminal Law / Rome Statute",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XVIII.10",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XVIII-10&chapter=18&clang=_en",
+      "title": "Rome Statute of the International Criminal Court — UNTC Status (Chapter XVIII.10)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Participants table & End Note 9 (Russian Federation)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Note 9: In a communication received on 30 November 2016, the Government of the Russian Federation informed the Secretary-General of its intention not to become a party to the Rome Statute signed on behalf of the Russian Federation on 13 September 2000. No ratification is recorded."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XVIII.10 confirms the Russian Federation signed the Rome Statute on 13 September 2000 and has never ratified it (notifying on 30 November 2016 of its intention not to become a party).",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.01
+}

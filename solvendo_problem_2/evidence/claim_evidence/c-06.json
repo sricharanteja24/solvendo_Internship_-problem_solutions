@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-06",
+  "claim": "The North Atlantic Treaty was signed on 4 April 1949 by twelve countries.",
+  "stated_source": "NATO, 'Member countries'.",
+  "as_of": "2026-12-04",
+  "topic": "Collective Security / NATO Enlargement",
+  "official_authority": "North Atlantic Treaty Organization (NATO)",
+  "primary_sources": [
+    {
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "title": "NATO member countries",
+      "issuing_authority": "North Atlantic Treaty Organization (NATO)",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-03-11",
+      "relevant_section": "1949 - The 12 founding members",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Twelve countries from Europe and North America signed the North Atlantic Treaty on 4 April 1949 in Washington, D.C."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "NATO's official 'Member countries' page confirms that twelve founding countries signed the North Atlantic Treaty on 4 April 1949.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

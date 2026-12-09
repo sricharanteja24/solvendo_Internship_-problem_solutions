@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-30",
+  "claim": "Montenegro joined NATO on 5 June 2017.",
+  "stated_source": "NATO, 'Member countries'.",
+  "as_of": "2026-12-04",
+  "topic": "Collective Security / NATO Enlargement",
+  "official_authority": "North Atlantic Treaty Organization (NATO)",
+  "primary_sources": [
+    {
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "title": "NATO member countries",
+      "issuing_authority": "North Atlantic Treaty Organization (NATO)",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-03-11",
+      "relevant_section": "2017 - The accession of Montenegro",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "The Accession Protocol was signed in May 2016 and Montenegro became a member of the Alliance on 5 June 2017."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "NATO's official 'Member countries' page explicitly confirms that Montenegro became a member of NATO on 5 June 2017.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

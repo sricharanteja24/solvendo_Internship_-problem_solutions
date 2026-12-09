@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-16",
+  "claim": "Tonga signed the Treaty on the Prohibition of Nuclear Weapons and subsequently ratified it on 7 July 2026.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Nuclear Disarmament / TPNW",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.9",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/Pages/showActionDetails.aspx?objid=08000002806a96e2&clang=_en",
+      "title": "UNTC Action Details — TPNW Accession by Tonga (Registration No. 56487)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-07-07",
+      "relevant_section": "Type of Action: Accession; Registration Date: 07/07/2026",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Participant(s): Tonga. Type of Action: Accession. Registration Date: 07/07/2026. UNTC Status table: Tonga — [no signature] — 7 Jul 2026 a."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XXVI.9 records Tonga's 7 July 2026 action as direct Accession ('7 Jul 2026 a') with no prior signature, contradicting the claim that Tonga signed and subsequently ratified the TPNW.",
+  "discrepancy_type": "accession_confused_with_signature_and_ratification",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.01
+}

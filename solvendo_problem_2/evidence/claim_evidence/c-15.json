@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-15",
+  "claim": "The Treaty on the Prohibition of Nuclear Weapons entered into force on 22 January 2021.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Nuclear Disarmament / TPNW",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.9",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26",
+      "title": "Treaty on the Prohibition of Nuclear Weapons — UNTC Status (Chapter XXVI.9)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Chapter XXVI.9 — Entry into force",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Entry into force: 22 January 2021, in accordance with article 15. Registration: 22 January 2021, No. 56487."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XXVI.9 explicitly records that the Treaty on the Prohibition of Nuclear Weapons entered into force on 22 January 2021 in accordance with Article 15.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

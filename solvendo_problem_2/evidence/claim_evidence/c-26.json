@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-26",
+  "claim": "The Treaty on the Prohibition of Nuclear Weapons currently has 96 states parties.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Nuclear Disarmament / TPNW",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.9",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXVI/xxvi-9.en.pdf",
+      "title": "Treaty on the Prohibition of Nuclear Weapons — UNTC Status (Chapter XXVI.9)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "pdf",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Page 1 — STATUS",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "STATUS: Signatories: 96. Parties: 75."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XXVI.9 records 96 signatories and 75 states parties to the Treaty on the Prohibition of Nuclear Weapons, contradicting the claim of 96 states parties.",
+  "discrepancy_type": "signatories_confused_with_parties",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

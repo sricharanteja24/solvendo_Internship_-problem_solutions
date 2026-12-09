@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-17",
+  "claim": "The Arms Trade Treaty currently has 130 states parties.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Arms Control / Arms Trade Treaty",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.8",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/viewdetails.aspx?src=treaty&mtdsg_no=xxvi-8&chapter=26&clang=_en",
+      "title": "Arms Trade Treaty — UNTC Status (Chapter XXVI.8)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-07",
+      "relevant_section": "Chapter XXVI.8 — Status",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Status: Signatories: 130. Parties: 118."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XXVI.8 records 130 signatories and 118 states parties to the Arms Trade Treaty, contradicting the claim of 130 states parties.",
+  "discrepancy_type": "signatories_confused_with_parties",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

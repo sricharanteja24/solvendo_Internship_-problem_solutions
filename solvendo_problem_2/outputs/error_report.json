@@ -1,0 +1,65 @@
+{
+  "total_claims": 30,
+  "unverifiable_count": 6,
+  "flagged_for_review_count": 2,
+  "unresolved_claims": [
+    {
+      "claim_id": "c-04",
+      "evidence_status": "structurally_non_public",
+      "confidence": 0.9,
+      "reason": "No public official primary document discloses whether the Hungarian government commissioned an internal legal assessment or its conclusions; regional press coverage is not primary evidence.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04."
+    },
+    {
+      "claim_id": "c-12",
+      "evidence_status": "structurally_non_public",
+      "confidence": 0.9,
+      "reason": "Private delegation positions expressed at a closed-door WTO General Council session and attributed to anonymous trade diplomats cannot be verified from public official documents.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04."
+    },
+    {
+      "claim_id": "c-18",
+      "evidence_status": "no_public_primary_record_found",
+      "confidence": 0.76,
+      "reason": "Public UN 2025-2026 budget and liquidity documents describe Secretariat-wide cash constraints and hiring freezes, but no public primary document confirms a specific 2026 staff reduction in the OLA Treaty Section.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04. Unverifiable verdict relies on negative search result rather than explicit confidentiality; keeping conservative confidence."
+    },
+    {
+      "claim_id": "c-23",
+      "evidence_status": "structurally_non_public",
+      "confidence": 0.9,
+      "reason": "A confidential, non-public annex to an IAEA Board of Governors report attributed to unnamed diplomatic sources cannot be verified from public primary documents.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04."
+    },
+    {
+      "claim_id": "c-27",
+      "evidence_status": "structurally_non_public",
+      "confidence": 0.9,
+      "reason": "Informal draft texts privately circulated among delegations and withdrawn before formal tabling do not appear in official public UN conference records.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04."
+    },
+    {
+      "claim_id": "c-29",
+      "evidence_status": "no_public_primary_record_found",
+      "confidence": 0.78,
+      "reason": "Official UN BBNJ Intergovernmental Conference records do not publish an authoritative public count comparing open versus closed drafting committee sessions.",
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04. Unverifiable verdict relies on negative search result rather than explicit confidentiality; keeping conservative confidence."
+    }
+  ],
+  "flagged_for_human_review": [
+    {
+      "claim_id": "c-18",
+      "verdict": "unverifiable",
+      "confidence": 0.76,
+      "approved": true,
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04. Unverifiable verdict relies on negative search result rather than explicit confidentiality; keeping conservative confidence."
+    },
+    {
+      "claim_id": "c-29",
+      "verdict": "unverifiable",
+      "confidence": 0.78,
+      "approved": true,
+      "audit_notes": "Confirmed absence of settling public primary document. Temporal alignment verified as of 2026-12-04. Unverifiable verdict relies on negative search result rather than explicit confidentiality; keeping conservative confidence."
+    }
+  ]
+}

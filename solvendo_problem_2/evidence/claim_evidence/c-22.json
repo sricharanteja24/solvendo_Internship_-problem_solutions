@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-22",
+  "claim": "The Paris Agreement entered into force on 4 November 2016.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "International Climate Law / Paris Agreement",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVII.7.d",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/showdetails.aspx?objid=0800000280458f37&clang=_en",
+      "title": "Paris Agreement — UNTC Full Details (Registration No. 54113)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "EIF information",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "EIF information: 4 November 2016, in accordance with article 21(1)."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XXVII.7.d explicitly records that the Paris Agreement entered into force on 4 November 2016 in accordance with Article 21(1).",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

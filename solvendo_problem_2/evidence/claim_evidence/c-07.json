@@ -1,0 +1,47 @@
+{
+  "claim_id": "c-07",
+  "claim": "Tonga became the 100th state party to the Treaty on the Prohibition of Nuclear Weapons when it joined on 7 July 2026.",
+  "stated_source": "ICAN press release, July 2026.",
+  "as_of": "2026-12-04",
+  "topic": "Nuclear Disarmament / TPNW",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.9",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVI-9&chapter=26",
+      "title": "Treaty on the Prohibition of Nuclear Weapons — UNTC Status (Chapter XXVI.9)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-08",
+      "relevant_section": "Chapter XXVI.9 — Status & Participants (Tonga)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Status: Signatories: 96. Parties: 75. Participant: Tonga — 7 Jul 2026 a (Accession)."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [
+    {
+      "url": "https://www.icanw.org/tonga",
+      "title": "ICAN — Tonga profile",
+      "issuing_authority": "ICAN (NGO secondary lead)",
+      "is_primary_official": false,
+      "authority_score": 0.35,
+      "document_format": "html",
+      "publication_or_status_date": null,
+      "relevant_section": null,
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Tonga became the 75th state party and the 100th state to accept legal obligations under the treaty either as a state party or a signatory."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XXVI.9 records 75 states parties (including Tonga's 7 July 2026 accession), not 100; Tonga was the 75th state party (100th combined party or non-party signatory).",
+  "discrepancy_type": "combined_total_confused_with_parties",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.01
+}

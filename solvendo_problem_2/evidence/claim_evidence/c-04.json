@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-04",
+  "claim": "Before notifying its withdrawal from the International Criminal Court, the Hungarian government commissioned an internal legal assessment which concluded that withdrawal would not affect its existing cooperation obligations in pending cases.",
+  "stated_source": "Reported in regional press coverage of the withdrawal.",
+  "as_of": "2026-12-04",
+  "topic": "International Criminal Law / ICC Withdrawal",
+  "official_authority": "Government of Hungary & UNTC (Chapter XVIII.10)",
+  "primary_sources": [],
+  "secondary_leads": [
+    {
+      "url": "https://treaties.un.org/doc/Publication/CN/2025/CN.225.2025-Eng.pdf",
+      "title": "C.N.225.2025.TREATIES-XVIII.10 — Hungary: Withdrawal from Rome Statute",
+      "issuing_authority": "United Nations Treaty Collection",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "pdf",
+      "publication_or_status_date": "2025-06-03",
+      "relevant_section": "Depositary Notification (does not mention any internal legal assessment)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Hungary notified withdrawal on 2 June 2025 (C.N.225.2025) and later withdrew that notification on 29 May 2026 (C.N.180.2026); neither official filing publishes or references an internal Hungarian legal assessment."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "evidence_status": "structurally_non_public",
+  "key_finding": "No public official primary document discloses whether the Hungarian government commissioned an internal legal assessment or its conclusions; regional press coverage is not primary evidence.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-20",
+  "claim": "In 2019 the United States informed the United Nations that it does not intend to become a party to the Arms Trade Treaty, and that it has no legal obligations arising from its 2013 signature.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Arms Control / Arms Trade Treaty",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVI.8",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/pages/viewdetails.aspx?src=treaty&mtdsg_no=xxvi-8&chapter=26&clang=_en",
+      "title": "Arms Trade Treaty — UNTC Status & End Note 3 (Chapter XXVI.8)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-07",
+      "relevant_section": "End Note 3 (United States of America communication, 18 July 2019)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "3 In a communication received on 18 July 2019, the Government of the United States of America informed the Secretary-General: \"This is to inform you, in connection with the Arms Trade Treaty, done at New York on April 2, 2013, that the United States does not intend to become a party to the treaty. Accordingly, the United States has no legal obligations arising from its signature on September 25, 2013.\""
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XXVI.8 End Note 3 quotes the 18 July 2019 US communication stating it does not intend to become a party to the Arms Trade Treaty and has no legal obligations from its 25 September 2013 signature.",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

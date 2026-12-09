@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-01",
+  "claim": "The BBNJ Agreement — the UNCLOS agreement on marine biodiversity beyond national jurisdiction, often called the High Seas Treaty — entered into force on 17 January 2026.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Law of the Sea / BBNJ Agreement",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXI.10",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/Pages/ViewDetails.aspx?chapter=21&clang=_en&mtdsg_no=XXI-10&src=TREATY",
+      "title": "Agreement under UNCLOS on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction (UNTC XXI.10)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "html",
+      "publication_or_status_date": "2026-12-07",
+      "relevant_section": "Chapter XXI.10 — Entry into force",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Entry into force: 17 January 2026, in accordance with article 68(1) of the Agreement which stipulates: \"This Agreement shall enter into force 120 days after the date of deposit of the sixtieth instrument of ratification, approval, acceptance or accession.\" Registration: 17 January 2026, No. 59087."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_support",
+  "key_finding": "UNTC Chapter XXI.10 explicitly records that the BBNJ Agreement entered into force on 17 January 2026 in accordance with Article 68(1).",
+  "discrepancy_type": null,
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

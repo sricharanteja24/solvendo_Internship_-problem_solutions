@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-02",
+  "claim": "The World Trade Organization currently has 164 members.",
+  "stated_source": "WTO, 'Members and Observers'.",
+  "as_of": "2026-12-04",
+  "topic": "International Trade / WTO Membership",
+  "official_authority": "World Trade Organization (WTO)",
+  "primary_sources": [
+    {
+      "url": "https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm",
+      "title": "WTO | Members and Observers",
+      "issuing_authority": "World Trade Organization",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-08-30",
+      "relevant_section": "Members and Observers header",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "166 members since 30 August 2024, with dates of WTO membership. Comoros — 21 August 2024. Timor-Leste — 30 August 2024."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "WTO's official 'Members and Observers' registry states the WTO has 166 members since 30 August 2024 (after Comoros and Timor-Leste joined), not 164.",
+  "discrepancy_type": "outdated_count",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

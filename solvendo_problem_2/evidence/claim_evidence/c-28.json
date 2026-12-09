@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-28",
+  "claim": "As of December 2026, 117 states had signed the BBNJ Agreement.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "Law of the Sea / BBNJ Agreement",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXI.10",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/doc/Publication/MTDSG/Volume%20II/Chapter%20XXI/XXI-10.en.pdf",
+      "title": "BBNJ Agreement — UNTC Status (Chapter XXI.10)",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "pdf",
+      "publication_or_status_date": "2026-12-07",
+      "relevant_section": "Page 1 — STATUS & Opening for Signature Note",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "STATUS: Signatories: 145. Parties: 110. The Agreement shall be open for signature in New York on 20 September 2023 and shall remain open for signature until 20 September 2025."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "UNTC Chapter XXI.10 records 145 signatories to the BBNJ Agreement (signature closed on 20 September 2025), contradicting the claim of 117 signatories as of December 2026.",
+  "discrepancy_type": "outdated_count",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

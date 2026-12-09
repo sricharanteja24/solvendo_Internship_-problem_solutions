@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-10",
+  "claim": "The United States has withdrawn from the Paris Agreement on one occasion, with the withdrawal taking effect on 4 November 2020.",
+  "stated_source": "United Nations Treaty Collection, depositary status.",
+  "as_of": "2026-12-04",
+  "topic": "International Climate Law / Paris Agreement",
+  "official_authority": "United Nations Treaty Collection (UNTC) — Chapter XXVII.7.d",
+  "primary_sources": [
+    {
+      "url": "https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf",
+      "title": "C.N.71.2025.TREATIES-XXVII.7.d — Paris Agreement: United States of America Withdrawal",
+      "issuing_authority": "United Nations Treaty Collection (Secretary-General as Depositary)",
+      "is_primary_official": true,
+      "authority_score": 1.0,
+      "document_format": "pdf",
+      "publication_or_status_date": "2025-01-27",
+      "relevant_section": "Depositary Notification C.N.71.2025.TREATIES-XXVII.7.d",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "UNITED STATES OF AMERICA: WITHDRAWAL. The above action was effected on 27 January 2025. The action shall take effect for the United States of America on 27 January 2026 in accordance with paragraphs 1 and 2 of article 28 of the Agreement."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "As of 4 December 2026, UNTC Depositary Notification C.N.71.2025 confirms a second US withdrawal from the Paris Agreement took effect on 27 January 2026 (in addition to 4 November 2020), not only one occasion.",
+  "discrepancy_type": "temporal_update_before_as_of",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

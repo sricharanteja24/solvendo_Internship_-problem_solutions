@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-09",
+  "claim": "Article 126 of the Rome Statute specifies that the Statute entered into force on 1 July 2002.",
+  "stated_source": "Rome Statute of the International Criminal Court, Article 126.",
+  "as_of": "2026-12-04",
+  "topic": "International Criminal Law / Rome Statute Text",
+  "official_authority": "United Nations Office of Legal Affairs / Rome Statute",
+  "primary_sources": [
+    {
+      "url": "https://legal.un.org/icc/statute/99_corr/13.htm",
+      "title": "Rome Statute of the International Criminal Court — Part 13, Final Clauses (Article 126)",
+      "issuing_authority": "United Nations Office of Legal Affairs",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "1998-07-17",
+      "relevant_section": "Part 13, Article 126(1)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Article 126. Entry into force. 1. This Statute shall enter into force on the first day of the month after the 60th day following the date of the deposit of the 60th instrument of ratification, acceptance, approval or accession with the Secretary-General of the United Nations."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "Article 126(1) of the Rome Statute specifies an entry-into-force trigger formula (first day of the month after the 60th day following the 60th deposit), not the calendar date 1 July 2002.",
+  "discrepancy_type": "treaty_text_vs_resulting_date",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.02
+}

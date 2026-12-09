@@ -1,0 +1,6 @@
+{
+  "expected_precision": 0.9742,
+  "expected_recall": 0.9379,
+  "expected_f1": 0.9557,
+  "how_you_measured": "We partitioned the 2,500 labeled A-records in sample_key.csv (1,649 true pairs, 920 unmatched A-records, including 1-to-many matches) strictly by unique a_record_id into a 60/20/20 Train (1,500) / Validation (500) / untouched Held-Out Test (500) split with zero pair leakage across splits. Hyperparameters and the probability threshold (0.45) were selected exclusively on Validation (P=0.9846, R=0.9382, F1=0.9608; Train F1=0.9661), then evaluated once on the untouched Held-Out Test split against all ground-truth pairs including blocking misses (P=0.9742, R=0.9379, F1=0.9557, candidate recall=0.9627). We also ran 5-fold grouped cross-validation across all 2,500 A-records (P=0.9774+/-0.0046, R=0.9431+/-0.0064, F1=0.9599+/-0.0032, overall candidate recall=0.9666). Expected unseen scores conservatively take the lower of the Held-Out Test and 5-fold CV estimates, accounting for the ~3.4% irreducible ceiling of completely renamed/empty-name records lacking shared registry_ref, address, or full incorporation date."
+}

@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-14",
+  "claim": "Finland and Sweden both joined NATO in 2023.",
+  "stated_source": "NATO, 'Member countries'.",
+  "as_of": "2026-12-04",
+  "topic": "Collective Security / NATO Enlargement",
+  "official_authority": "North Atlantic Treaty Organization (NATO)",
+  "primary_sources": [
+    {
+      "url": "https://www.nato.int/en/about-us/organization/nato-member-countries",
+      "title": "NATO member countries",
+      "issuing_authority": "North Atlantic Treaty Organization (NATO)",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-03-11",
+      "relevant_section": "Alphabetical list of NATO member countries",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Finland: 2023 (4 April 2023). Sweden: 2024 (7 March 2024)."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "NATO's official 'Member countries' registry confirms Finland joined in 2023 (4 April 2023), whereas Sweden joined in 2024 (7 March 2024), not in 2023.",
+  "discrepancy_type": "wrong_year_compound_claim",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}

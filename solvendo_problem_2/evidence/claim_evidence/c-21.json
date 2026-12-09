@@ -1,0 +1,31 @@
+{
+  "claim_id": "c-21",
+  "claim": "Comoros became the World Trade Organization's 166th member when it acceded on 21 August 2024.",
+  "stated_source": "WTO, 'Members and Observers'.",
+  "as_of": "2026-12-04",
+  "topic": "International Trade / WTO Membership",
+  "official_authority": "World Trade Organization (WTO)",
+  "primary_sources": [
+    {
+      "url": "https://www.wto.org/english/news_e/news24_e/acc_21aug24_e.htm",
+      "title": "DG Okonjo-Iweala welcomes Comoros as 165th WTO member",
+      "issuing_authority": "World Trade Organization",
+      "is_primary_official": true,
+      "authority_score": 0.99,
+      "document_format": "html",
+      "publication_or_status_date": "2024-08-21",
+      "relevant_section": "Official WTO Accession Announcement (21 August 2024)",
+      "retrieval_date": "2026-12-09",
+      "extracted_passages": [
+        "Comoros joined the WTO on 21 August as its 165th member, after 17 years of negotiating its accession terms with WTO members."
+      ],
+      "access_limitation": null
+    }
+  ],
+  "secondary_leads": [],
+  "evidence_status": "direct_primary_contradiction",
+  "key_finding": "Official WTO records confirm Comoros joined on 21 August 2024 as the 165th WTO member, not the 166th (Timor-Leste became the 166th member on 30 August 2024).",
+  "discrepancy_type": "wrong_ordinal_rank",
+  "temporal_check_passed": true,
+  "nuance_penalty": 0.0
+}
